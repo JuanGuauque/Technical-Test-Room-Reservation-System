@@ -1,21 +1,5 @@
 # Technical Test: Room Reservation System
 
-> ## 🎥 RECORD YOUR ENTIRE SESSION
-> **This is mandatory.** We evaluate the process, not just the result.
-> Your recording is more important than your code.
-
-> ## 🤖 YOU MUST USE AI
-> **Tests without AI usage will not be evaluated.**
-> Use Claude Code, Copilot, or similar. This test is designed to showcase your AI-assisted development skills. Impress us.
-
-**Duration:** 45 minutes maximum
-
-**Deliverables:**
-- Git repository with all tests passing
-- Session recording (in repo or via email)
-
----
-
 ## The Problem
 
 **MeetingRooms Inc.** needs an API to manage meeting room reservations. The system must prevent booking conflicts.
